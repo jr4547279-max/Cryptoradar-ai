@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:39:51.192827+00:00",
+  "generatedAt": "2026-11-29T08:47:07.215193+00:00",
   "status": "evaluated",
   "model": "trend-logistic-v1",
   "trainingData": "Real CoinGecko historical market_chart prices and prospective recorded prices only; synthetic scenarios excluded",
@@ -51,16 +51,16 @@
   "trainEndDateUtc": "2026-08-17",
   "holdoutStartDateUtc": "2026-08-19",
   "holdoutEndDateUtc": "2026-11-28",
-  "holdoutBrier": 0.252194,
-  "constantTrainRateBrier": 0.251473,
+  "holdoutBrier": 0.251774,
+  "constantTrainRateBrier": 0.25111,
   "neutral50Brier": 0.25,
   "bestConstantBaselineBrier": 0.25,
   "bestConstantBaselineName": "neutral_0.5",
   "betterThanConstantBaseline": false,
-  "baselineImprovementBrier": -0.002194,
-  "holdoutLogLoss": 0.697609,
-  "holdoutAccuracy": 0.51823,
-  "constantMajorityAccuracy": 0.493738,
+  "baselineImprovementBrier": -0.001774,
+  "holdoutLogLoss": 0.69676,
+  "holdoutAccuracy": 0.52491,
+  "constantMajorityAccuracy": 0.499304,
   "calibrationBins": [
     {
       "lowerBound": 0.2,
@@ -81,21 +81,21 @@
       "upperBound": 0.5,
       "count": 3224,
       "meanPredictedProbability": 0.46105,
-      "observedUpRate": 0.4938
+      "observedUpRate": 0.48697
     },
     {
       "lowerBound": 0.5,
       "upperBound": 0.6,
       "count": 237,
       "meanPredictedProbability": 0.51307,
-      "observedUpRate": 0.68776
+      "observedUpRate": 0.69198
     },
     {
       "lowerBound": 0.6,
       "upperBound": 0.7,
       "count": 1,
       "meanPredictedProbability": 0.67383,
-      "observedUpRate": 0.0
+      "observedUpRate": 1.0
     }
   ],
   "walkForwardCV": {
@@ -276,7 +276,7 @@
     "epochsRun": 519,
     "convergedByGradientTolerance": true
   },
-  "datasetSha256": "cc43d9beea55e3ccbeafb23567ffddcabab2e655729fd10d611018b261991982",
+  "datasetSha256": "7d33997a7e29fed585541d501aa34f480d5c14c65ff067f0ba380172ab400789",
   "holdoutStatus": "REUSED_HISTORICAL_EXPLORATORY_BENCHMARK",
   "independentProspectiveValidationRequired": true,
   "holdoutLimitations": [
