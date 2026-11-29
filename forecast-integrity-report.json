@@ -1,8 +1,8 @@
 {
   "status": "FAIL",
   "forecasts": 3413,
-  "matured": 3301,
-  "pending": 112,
+  "matured": 3302,
+  "pending": 111,
   "issues": [
     {
       "index": 101,
@@ -407,5 +407,5 @@
   ],
   "issueCount": 1401,
   "limitation": "Checks internal consistency, not independent immutability or market data authenticity.",
-  "checkedAt": "2026-11-28T19:02:18.114157+00:00"
+  "checkedAt": "2026-11-29T00:45:50.337071+00:00"
 }
