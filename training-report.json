@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:37:25.535929+00:00",
+  "generatedAt": "2026-12-04T17:58:11.772994+00:00",
   "status": "evaluated",
   "model": "trend-logistic-v1",
   "trainingData": "Real CoinGecko historical market_chart prices and prospective recorded prices only; synthetic scenarios excluded",
@@ -51,16 +51,16 @@
   "trainEndDateUtc": "2026-08-22",
   "holdoutStartDateUtc": "2026-08-24",
   "holdoutEndDateUtc": "2026-12-03",
-  "holdoutBrier": 0.250967,
-  "constantTrainRateBrier": 0.250838,
+  "holdoutBrier": 0.250744,
+  "constantTrainRateBrier": 0.250303,
   "neutral50Brier": 0.25,
   "bestConstantBaselineBrier": 0.25,
   "bestConstantBaselineName": "neutral_0.5",
   "betterThanConstantBaseline": false,
-  "baselineImprovementBrier": -0.000967,
-  "holdoutLogLoss": 0.695139,
-  "holdoutAccuracy": 0.522739,
-  "constantMajorityAccuracy": 0.495657,
+  "baselineImprovementBrier": -0.000744,
+  "holdoutLogLoss": 0.694706,
+  "holdoutAccuracy": 0.525805,
+  "constantMajorityAccuracy": 0.506387,
   "calibrationBins": [
     {
       "lowerBound": 0.2,
@@ -74,21 +74,21 @@
       "upperBound": 0.4,
       "count": 81,
       "meanPredictedProbability": 0.37949,
-      "observedUpRate": 0.51852
+      "observedUpRate": 0.53086
     },
     {
       "lowerBound": 0.4,
       "upperBound": 0.5,
       "count": 3360,
       "meanPredictedProbability": 0.46886,
-      "observedUpRate": 0.48839
+      "observedUpRate": 0.48006
     },
     {
       "lowerBound": 0.5,
       "upperBound": 0.6,
       "count": 469,
       "meanPredictedProbability": 0.50945,
-      "observedUpRate": 0.61407
+      "observedUpRate": 0.58209
     },
     {
       "lowerBound": 0.6,
@@ -276,7 +276,7 @@
     "epochsRun": 505,
     "convergedByGradientTolerance": true
   },
-  "datasetSha256": "73efc68dadafe1a060fa3bdac201a2eb9e2613061f51ff9253e6cd85d06c5eda",
+  "datasetSha256": "e482a2d388d21884bd46672e45c20bbfc443c1f5cc73414897a8fc0e148e3a14",
   "holdoutStatus": "REUSED_HISTORICAL_EXPLORATORY_BENCHMARK",
   "independentProspectiveValidationRequired": true,
   "holdoutLimitations": [
