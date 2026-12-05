@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:01:54.883799+00:00",
+  "generatedAt": "2026-12-05T17:57:30.870473+00:00",
   "status": "CAP_REACHED",
   "source": "CoinGecko public API /coins/{id}/market_chart",
   "candidateUniverse": "Core-asset priority list intersected with recent live observations",

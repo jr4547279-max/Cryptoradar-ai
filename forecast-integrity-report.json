@@ -1,7 +1,7 @@
 {
   "status": "FAIL",
-  "forecasts": 4007,
-  "matured": 3896,
+  "forecasts": 4106,
+  "matured": 3995,
   "pending": 111,
   "issues": [
     {
@@ -405,7 +405,7 @@
       "reason": "missing_challenger_trialId"
     }
   ],
-  "issueCount": 1963,
+  "issueCount": 2056,
   "limitation": "Checks internal consistency, not independent immutability or market data authenticity.",
-  "checkedAt": "2026-12-05T09:09:24.678651+00:00"
+  "checkedAt": "2026-12-05T18:01:17.045603+00:00"
 }
