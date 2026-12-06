@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:02:55.275855+00:00",
+  "generatedAt": "2026-12-06T07:31:26.130405+00:00",
   "status": "evaluated",
   "model": "trend-logistic-v1",
   "trainingData": "Real CoinGecko historical market_chart prices and prospective recorded prices only; synthetic scenarios excluded",
@@ -51,16 +51,16 @@
   "trainEndDateUtc": "2026-08-24",
   "holdoutStartDateUtc": "2026-08-26",
   "holdoutEndDateUtc": "2026-12-05",
-  "holdoutBrier": 0.253415,
-  "constantTrainRateBrier": 0.25026,
+  "holdoutBrier": 0.252813,
+  "constantTrainRateBrier": 0.250329,
   "neutral50Brier": 0.25,
   "bestConstantBaselineBrier": 0.25,
   "bestConstantBaselineName": "neutral_0.5",
   "betterThanConstantBaseline": false,
-  "baselineImprovementBrier": -0.003415,
-  "holdoutLogLoss": 0.701044,
-  "holdoutAccuracy": 0.514356,
-  "constantMajorityAccuracy": 0.509406,
+  "baselineImprovementBrier": -0.002813,
+  "holdoutLogLoss": 0.699802,
+  "holdoutAccuracy": 0.520545,
+  "constantMajorityAccuracy": 0.508168,
   "calibrationBins": [
     {
       "lowerBound": 0.0,
@@ -81,7 +81,7 @@
       "upperBound": 0.3,
       "count": 66,
       "meanPredictedProbability": 0.26019,
-      "observedUpRate": 0.4697
+      "observedUpRate": 0.45455
     },
     {
       "lowerBound": 0.3,
@@ -95,21 +95,21 @@
       "upperBound": 0.5,
       "count": 2652,
       "meanPredictedProbability": 0.46292,
-      "observedUpRate": 0.48529
+      "observedUpRate": 0.4819
     },
     {
       "lowerBound": 0.5,
       "upperBound": 0.6,
       "count": 911,
       "meanPredictedProbability": 0.52001,
-      "observedUpRate": 0.51262
+      "observedUpRate": 0.52799
     },
     {
       "lowerBound": 0.6,
       "upperBound": 0.7,
       "count": 10,
       "meanPredictedProbability": 0.63481,
-      "observedUpRate": 0.4
+      "observedUpRate": 0.5
     },
     {
       "lowerBound": 0.7,
@@ -297,7 +297,7 @@
     "epochsRun": 800,
     "convergedByGradientTolerance": false
   },
-  "datasetSha256": "e43a95fb114a8d5abc11668c41a0865ee8381283ebe5de5e6e515f8c104a5e38",
+  "datasetSha256": "46737c92276491b2a8adb92b2f77dba232ebf64c2bb0200506a43e8cbe647d61",
   "holdoutStatus": "REUSED_HISTORICAL_EXPLORATORY_BENCHMARK",
   "independentProspectiveValidationRequired": true,
   "holdoutLimitations": [
