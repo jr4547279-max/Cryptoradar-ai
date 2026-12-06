@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:08:25.808091+00:00",
+  "generatedAt": "2026-12-06T23:22:36.018713+00:00",
   "status": "evaluated",
   "model": "trend-logistic-v1",
   "trainingData": "Real CoinGecko historical market_chart prices and prospective recorded prices only; synthetic scenarios excluded",
@@ -51,16 +51,16 @@
   "trainEndDateUtc": "2026-08-24",
   "holdoutStartDateUtc": "2026-08-26",
   "holdoutEndDateUtc": "2026-12-05",
-  "holdoutBrier": 0.252766,
-  "constantTrainRateBrier": 0.250676,
+  "holdoutBrier": 0.25281,
+  "constantTrainRateBrier": 0.250871,
   "neutral50Brier": 0.25,
   "bestConstantBaselineBrier": 0.25,
   "bestConstantBaselineName": "neutral_0.5",
   "betterThanConstantBaseline": false,
-  "baselineImprovementBrier": -0.002766,
-  "holdoutLogLoss": 0.699738,
-  "holdoutAccuracy": 0.521782,
-  "constantMajorityAccuracy": 0.50198,
+  "baselineImprovementBrier": -0.00281,
+  "holdoutLogLoss": 0.699794,
+  "holdoutAccuracy": 0.517822,
+  "constantMajorityAccuracy": 0.498515,
   "calibrationBins": [
     {
       "lowerBound": 0.0,
@@ -81,7 +81,7 @@
       "upperBound": 0.3,
       "count": 66,
       "meanPredictedProbability": 0.26019,
-      "observedUpRate": 0.4697
+      "observedUpRate": 0.45455
     },
     {
       "lowerBound": 0.3,
@@ -95,14 +95,14 @@
       "upperBound": 0.5,
       "count": 2652,
       "meanPredictedProbability": 0.46292,
-      "observedUpRate": 0.48529
+      "observedUpRate": 0.49133
     },
     {
       "lowerBound": 0.5,
       "upperBound": 0.6,
       "count": 911,
       "meanPredictedProbability": 0.52001,
-      "observedUpRate": 0.54446
+      "observedUpRate": 0.54336
     },
     {
       "lowerBound": 0.6,
@@ -297,7 +297,7 @@
     "epochsRun": 800,
     "convergedByGradientTolerance": false
   },
-  "datasetSha256": "c06bc68c34a3d3f8efa12ab14f2c9bec7cad626ddc07af4106efdad15e62f786",
+  "datasetSha256": "538a520c3a517bb5f6d8a35d9b79858af4bcd7c77271bcc5f9ccbc26856b4701",
   "holdoutStatus": "REUSED_HISTORICAL_EXPLORATORY_BENCHMARK",
   "independentProspectiveValidationRequired": true,
   "holdoutLimitations": [
