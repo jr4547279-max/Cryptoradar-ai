@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-09T21:03:20.159258+00:00",
+  "checkedAt": "2026-12-10T09:40:43.898287+00:00",
   "mode": "AUTONOMOUS_RESEARCH_ONLY",
   "dataCollection": "scheduled_hourly",
   "training": "evaluated",
-  "historicalHoldoutBeatsBaseline": false,
+  "historicalHoldoutBeatsBaseline": true,
   "rewardEligibleShadowAgents": [],
   "automaticModelPromotion": false,
   "realTradingEnabled": false,
