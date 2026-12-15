@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:51:40.011301+00:00",
+  "generatedAt": "2026-12-15T05:04:47.469094+00:00",
   "status": "CAP_REACHED",
   "source": "CoinGecko public API /coins/{id}/market_chart",
   "candidateUniverse": "Core-asset priority list intersected with recent live observations",
@@ -10,9 +10,9 @@
   "assetLimit": 30,
   "requestSpacingSeconds": 15,
   "assetsWithStoredHistory": 30,
-  "uniqueCoinUtcDays": 9450,
-  "distinctUtcDays": 315,
-  "storedObservations": 9450,
+  "uniqueCoinUtcDays": 9420,
+  "distinctUtcDays": 314,
+  "storedObservations": 9420,
   "invalidStoredRows": 0,
   "failedAssets": [],
   "limitations": [
