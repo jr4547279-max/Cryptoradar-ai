@@ -1,83 +1,83 @@
 {
-  "generatedAt": "2026-11-30T19:43:52.499261+00:00",
+  "generatedAt": "2026-12-15T02:42:54.206453+00:00",
   "status": "evaluated",
   "source": "Binance Vision public historical daily spot candles, USDT-quoted, not GBP",
   "pairs": {
-    "BTCUSDT": 549,
-    "ETHUSDT": 549,
-    "SOLUSDT": 549,
-    "BNBUSDT": 549,
-    "XRPUSDT": 549
+    "BTCUSDT": 548,
+    "ETHUSDT": 548,
+    "SOLUSDT": 548,
+    "BNBUSDT": 548,
+    "XRPUSDT": 548
   },
-  "examples": 2670,
+  "examples": 2665,
   "method": "Regularized logistic regression; past 1/3/7/14-day log returns",
   "validation": "Chronological 70/30 time split with 2-day embargo; one held-out period; no synthetic samples",
   "downloadErrors": [],
   "warning": "Research only. USDT prices are not GBP prices. A single holdout cannot establish predictive skill or profitable trading.",
   "trainExamples": 1855,
-  "testExamples": 805,
-  "testStart": "2026-05-23",
-  "holdoutBrier": 0.24998,
-  "constantTrainRateBrier": 0.24999,
+  "testExamples": 800,
+  "testStart": "2026-06-23",
+  "holdoutBrier": 0.2507,
+  "constantTrainRateBrier": 0.25076,
   "betterThanConstantBaseline": true,
   "walkForward": {
     "status": "evaluated",
     "folds": [
       {
-        "start": "2025-12-14",
-        "end": "2026-03-03",
+        "start": "2026-01-14",
+        "end": "2026-04-03",
         "trainExamples": 1055,
         "testExamples": 400,
         "brier": {
-          "constant": 0.251427,
-          "momentum": 0.24975,
-          "reversal": 0.25525,
-          "logistic": 0.251677
+          "constant": 0.25133,
+          "momentum": 0.247,
+          "reversal": 0.258,
+          "logistic": 0.248895
         }
       },
       {
-        "start": "2026-03-04",
-        "end": "2026-05-22",
+        "start": "2026-04-04",
+        "end": "2026-06-22",
         "trainExamples": 1455,
         "testExamples": 400,
         "brier": {
-          "constant": 0.250348,
-          "momentum": 0.2495,
-          "reversal": 0.2555,
-          "logistic": 0.250406
+          "constant": 0.24933,
+          "momentum": 0.2505,
+          "reversal": 0.2545,
+          "logistic": 0.247543
         }
       },
       {
-        "start": "2026-05-23",
-        "end": "2026-08-10",
+        "start": "2026-06-23",
+        "end": "2026-09-10",
         "trainExamples": 1855,
         "testExamples": 400,
         "brier": {
-          "constant": 0.249654,
-          "momentum": 0.24875,
-          "reversal": 0.25625,
-          "logistic": 0.247159
+          "constant": 0.251648,
+          "momentum": 0.25675,
+          "reversal": 0.24825,
+          "logistic": 0.252975
         }
       },
       {
-        "start": "2026-08-11",
-        "end": "2026-10-30",
+        "start": "2026-09-11",
+        "end": "2026-11-29",
         "trainExamples": 2255,
-        "testExamples": 405,
+        "testExamples": 400,
         "brier": {
-          "constant": 0.250803,
-          "momentum": 0.260278,
-          "reversal": 0.244722,
-          "logistic": 0.254365
+          "constant": 0.249853,
+          "momentum": 0.2575,
+          "reversal": 0.2475,
+          "logistic": 0.249671
         }
       }
     ],
-    "testExamples": 1605,
+    "testExamples": 1600,
     "aggregateBrier": {
-      "constant": 0.250559,
-      "momentum": 0.252095,
-      "reversal": 0.252905,
-      "logistic": 0.250913
+      "constant": 0.25054,
+      "momentum": 0.252937,
+      "reversal": 0.252063,
+      "logistic": 0.249771
     },
     "method": "Four expanding-window chronological folds, 2-day embargo, training-only scaling and L2 logistic regression",
     "caution": "Exploratory comparison, not untouched final validation. No demonstrated profitability."
@@ -85,29 +85,29 @@
   "regimes": {
     "method": "Fixed illustrative regimes: 14-day log momentum \u00b18%; trailing 7-day daily-return volatility 5.5%; volatility takes precedence.",
     "counts": {
-      "range_or_mixed": 1634,
-      "uptrend": 437,
-      "downtrend": 505,
+      "range_or_mixed": 1572,
+      "downtrend": 591,
+      "uptrend": 408,
       "high_volatility": 94
     },
     "note": "Descriptive research, not learned regime classification or a validated trading signal."
   },
   "agentCouncil": {
     "status": "experimental",
-    "sampleCount": 2670,
+    "sampleCount": 2665,
     "decisions": {
-      "NO_TRADE": 2641,
-      "PAPER_LONG_CANDIDATE": 13,
-      "PAPER_SHORT_CANDIDATE": 16
+      "NO_TRADE": 2636,
+      "PAPER_SHORT_CANDIDATE": 17,
+      "PAPER_LONG_CANDIDATE": 12
     },
     "description": "Five fixed-rule specialists; disagreement and risk gates default to no trade.",
     "limitations": "Not trained, not validated as profitable, and does not place orders."
   },
   "trainedCouncil": {
     "status": "evaluated",
-    "trainExamples": 2125,
+    "trainExamples": 2120,
     "testExamples": 535,
-    "testStart": "2026-07-16",
+    "testStart": "2026-08-15",
     "agents": [
       "short_term",
       "medium_term",
@@ -116,34 +116,34 @@
     ],
     "scores": {
       "baseline": {
-        "brier": 0.251308,
-        "logLoss": 0.695765,
-        "directionAccuracy": 0.45981
+        "brier": 0.250417,
+        "logLoss": 0.693982,
+        "directionAccuracy": 0.49159
       },
       "short_term": {
-        "brier": 0.25322,
-        "logLoss": 0.699637,
-        "directionAccuracy": 0.48224
+        "brier": 0.253158,
+        "logLoss": 0.699512,
+        "directionAccuracy": 0.48411
       },
       "medium_term": {
-        "brier": 0.252037,
-        "logLoss": 0.69724,
-        "directionAccuracy": 0.4729
+        "brier": 0.250393,
+        "logLoss": 0.693927,
+        "directionAccuracy": 0.48411
       },
       "long_term": {
-        "brier": 0.251272,
-        "logLoss": 0.695692,
-        "directionAccuracy": 0.48224
+        "brier": 0.250199,
+        "logLoss": 0.693547,
+        "directionAccuracy": 0.50467
       },
       "full_context": {
-        "brier": 0.253036,
-        "logLoss": 0.699246,
-        "directionAccuracy": 0.4729
+        "brier": 0.252089,
+        "logLoss": 0.697334,
+        "directionAccuracy": 0.46168
       },
       "equal_weight_council": {
-        "brier": 0.25224,
-        "logLoss": 0.697637,
-        "directionAccuracy": 0.48972
+        "brier": 0.251233,
+        "logLoss": 0.695615,
+        "directionAccuracy": 0.4785
       }
     },
     "councilBeatsBaselineBrier": false,
@@ -164,8 +164,8 @@
       {
         "bucket": 2,
         "count": 535,
-        "meanPrediction": 0.48668,
-        "observedUpRate": 0.54019
+        "meanPrediction": 0.48629,
+        "observedUpRate": 0.50841
       },
       {
         "bucket": 3,
@@ -187,136 +187,136 @@
     "status": "evaluated",
     "folds": [
       {
-        "start": "2026-02-06",
-        "trainExamples": 1325,
-        "testExamples": 400,
+        "start": "2026-03-08",
+        "trainExamples": 1320,
+        "testExamples": 395,
         "brier": {
-          "baseline": 0.249926,
-          "council": 0.248965,
-          "short_term": 0.250156,
-          "medium_term": 0.247574,
-          "long_term": 0.249974,
-          "full_context": 0.249183
+          "baseline": 0.251406,
+          "council": 0.251078,
+          "short_term": 0.250761,
+          "medium_term": 0.251196,
+          "long_term": 0.251723,
+          "full_context": 0.251133
         },
         "perAsset": {
           "BTCUSDT": {
-            "examples": 80,
-            "councilBrier": 0.249364,
-            "baselineBrier": 0.250024
+            "examples": 79,
+            "councilBrier": 0.251828,
+            "baselineBrier": 0.25273
           },
           "ETHUSDT": {
-            "examples": 80,
-            "councilBrier": 0.249542,
-            "baselineBrier": 0.250392
+            "examples": 79,
+            "councilBrier": 0.250863,
+            "baselineBrier": 0.252289
           },
           "SOLUSDT": {
-            "examples": 80,
-            "councilBrier": 0.246591,
-            "baselineBrier": 0.250024
+            "examples": 79,
+            "councilBrier": 0.25205,
+            "baselineBrier": 0.251406
           },
           "BNBUSDT": {
-            "examples": 80,
-            "councilBrier": 0.249004,
-            "baselineBrier": 0.250024
+            "examples": 79,
+            "councilBrier": 0.252216,
+            "baselineBrier": 0.252289
           },
           "XRPUSDT": {
-            "examples": 80,
-            "councilBrier": 0.250326,
-            "baselineBrier": 0.249166
+            "examples": 79,
+            "councilBrier": 0.248432,
+            "baselineBrier": 0.248319
           }
         }
       },
       {
-        "start": "2026-04-27",
-        "trainExamples": 1725,
-        "testExamples": 400,
+        "start": "2026-05-27",
+        "trainExamples": 1720,
+        "testExamples": 395,
         "brier": {
-          "baseline": 0.249367,
-          "council": 0.248909,
-          "short_term": 0.249525,
-          "medium_term": 0.24913,
-          "long_term": 0.248932,
-          "full_context": 0.248668
+          "baseline": 0.24954,
+          "council": 0.247793,
+          "short_term": 0.248654,
+          "medium_term": 0.247387,
+          "long_term": 0.24872,
+          "full_context": 0.246986
         },
         "perAsset": {
           "BTCUSDT": {
-            "examples": 80,
-            "councilBrier": 0.248882,
-            "baselineBrier": 0.249276
+            "examples": 79,
+            "councilBrier": 0.248789,
+            "baselineBrier": 0.249196
           },
           "ETHUSDT": {
-            "examples": 80,
-            "councilBrier": 0.248339,
-            "baselineBrier": 0.249581
+            "examples": 79,
+            "councilBrier": 0.247481,
+            "baselineBrier": 0.249961
           },
           "SOLUSDT": {
-            "examples": 80,
-            "councilBrier": 0.249936,
-            "baselineBrier": 0.249276
+            "examples": 79,
+            "councilBrier": 0.247259,
+            "baselineBrier": 0.249196
           },
           "BNBUSDT": {
-            "examples": 80,
-            "councilBrier": 0.248881,
-            "baselineBrier": 0.249428
+            "examples": 79,
+            "councilBrier": 0.248014,
+            "baselineBrier": 0.249961
           },
           "XRPUSDT": {
-            "examples": 80,
-            "councilBrier": 0.248505,
-            "baselineBrier": 0.249276
+            "examples": 79,
+            "councilBrier": 0.247421,
+            "baselineBrier": 0.249387
           }
         }
       },
       {
-        "start": "2026-07-16",
-        "trainExamples": 2125,
-        "testExamples": 400,
+        "start": "2026-08-15",
+        "trainExamples": 2120,
+        "testExamples": 395,
         "brier": {
-          "baseline": 0.252275,
-          "council": 0.253717,
-          "short_term": 0.255392,
-          "medium_term": 0.253495,
-          "long_term": 0.251918,
-          "full_context": 0.254776
+          "baseline": 0.251122,
+          "council": 0.25278,
+          "short_term": 0.254125,
+          "medium_term": 0.252882,
+          "long_term": 0.251002,
+          "full_context": 0.25404
         },
         "perAsset": {
           "BTCUSDT": {
-            "examples": 80,
-            "councilBrier": 0.253528,
-            "baselineBrier": 0.251928
+            "examples": 79,
+            "councilBrier": 0.251653,
+            "baselineBrier": 0.250707
           },
           "ETHUSDT": {
-            "examples": 80,
-            "councilBrier": 0.252937,
-            "baselineBrier": 0.252969
+            "examples": 79,
+            "councilBrier": 0.251092,
+            "baselineBrier": 0.251399
           },
           "SOLUSDT": {
-            "examples": 80,
-            "councilBrier": 0.253358,
-            "baselineBrier": 0.252275
+            "examples": 79,
+            "councilBrier": 0.253389,
+            "baselineBrier": 0.251053
           },
           "BNBUSDT": {
-            "examples": 80,
-            "councilBrier": 0.253927,
-            "baselineBrier": 0.253316
+            "examples": 79,
+            "councilBrier": 0.25311,
+            "baselineBrier": 0.252438
           },
           "XRPUSDT": {
-            "examples": 80,
-            "councilBrier": 0.254834,
-            "baselineBrier": 0.250887
+            "examples": 79,
+            "councilBrier": 0.254657,
+            "baselineBrier": 0.250014
           }
         }
       }
     ],
-    "testExamples": 1200,
+    "testExamples": 1185,
     "aggregateBrier": {
-      "baseline": 0.250523,
-      "council": 0.25053,
-      "short_term": 0.251691,
-      "medium_term": 0.250066,
-      "long_term": 0.250275,
-      "full_context": 0.250876
+      "baseline": 0.250689,
+      "council": 0.25055,
+      "short_term": 0.25118,
+      "medium_term": 0.250488,
+      "long_term": 0.250482,
+      "full_context": 0.25072
     },
-    "councilBeatsBaseline": false,
+    "councilBeatsBaseline": true,
     "foldsBeatingBaseline": 2,
     "method": "Three expanding chronological windows with two-day embargo and per-asset diagnostics; each model fitted on past data only.",
     "warning": "Exploratory windows on already inspected historical data. Overlapping research with previous evaluations means these are NOT new independent confirmations."
@@ -325,44 +325,44 @@
     "status": "evaluated",
     "folds": [
       {
-        "start": "2026-02-06",
+        "start": "2026-03-08",
+        "selectedOnPastValidation": "medium_term",
+        "validationExamples": 330,
+        "testExamples": 395,
+        "brier": {
+          "baseline": 0.251406,
+          "selected": 0.251196,
+          "equal_weight_council": 0.251078
+        }
+      },
+      {
+        "start": "2026-05-27",
         "selectedOnPastValidation": "short_term",
-        "validationExamples": 335,
-        "testExamples": 400,
+        "validationExamples": 430,
+        "testExamples": 395,
         "brier": {
-          "baseline": 0.249926,
-          "selected": 0.250156,
-          "equal_weight_council": 0.248965
+          "baseline": 0.24954,
+          "selected": 0.248654,
+          "equal_weight_council": 0.247793
         }
       },
       {
-        "start": "2026-04-27",
-        "selectedOnPastValidation": "medium_term",
-        "validationExamples": 435,
-        "testExamples": 400,
+        "start": "2026-08-15",
+        "selectedOnPastValidation": "full_context",
+        "validationExamples": 530,
+        "testExamples": 395,
         "brier": {
-          "baseline": 0.249367,
-          "selected": 0.24913,
-          "equal_weight_council": 0.248909
-        }
-      },
-      {
-        "start": "2026-07-16",
-        "selectedOnPastValidation": "medium_term",
-        "validationExamples": 535,
-        "testExamples": 400,
-        "brier": {
-          "baseline": 0.252275,
-          "selected": 0.253495,
-          "equal_weight_council": 0.253717
+          "baseline": 0.251122,
+          "selected": 0.25404,
+          "equal_weight_council": 0.25278
         }
       }
     ],
-    "testExamples": 1200,
+    "testExamples": 1185,
     "aggregateBrier": {
-      "baseline": 0.250523,
-      "selected": 0.250927,
-      "equal_weight_council": 0.25053
+      "baseline": 0.250689,
+      "selected": 0.251297,
+      "equal_weight_council": 0.25055
     },
     "selectionBeatsBaseline": false,
     "method": "Nested chronological validation: select among four specialists and equal-weight council using only earlier validation; refit on pre-test data; evaluate later period with two-day embargo.",
@@ -373,85 +373,86 @@
     "method": "Fixed council decisions evaluated on walk-forward test date windows; next-day close-to-close returns, fixed assumed round-trip cost.",
     "folds": [
       {
-        "start": "2025-12-14",
-        "end": "2026-03-03",
-        "observations": 400,
-        "signals": 3,
-        "coverage": 0.0075,
-        "correctDirections": 1,
-        "directionalHitRate": 0.33333,
-        "sumGrossUnitNotionalReturns": -0.032829,
-        "sumNetUnitNotionalReturns": -0.044829,
-        "assumedRoundTripCost": 0.004,
-        "noTradeReasons": {
-          "Specialists disagree or have insufficient conviction": 344,
-          "Volatile market regime: abstain": 30,
-          "Risk or estimated execution cost gate blocked": 23
-        }
-      },
-      {
-        "start": "2026-03-04",
-        "end": "2026-05-22",
+        "start": "2026-01-14",
+        "end": "2026-04-03",
         "observations": 400,
         "signals": 2,
         "coverage": 0.005,
-        "correctDirections": 1,
-        "directionalHitRate": 0.5,
-        "sumGrossUnitNotionalReturns": 0.051367,
-        "sumNetUnitNotionalReturns": 0.043367,
+        "correctDirections": 0,
+        "directionalHitRate": 0.0,
+        "sumGrossUnitNotionalReturns": -0.053508,
+        "sumNetUnitNotionalReturns": -0.061508,
         "assumedRoundTripCost": 0.004,
         "noTradeReasons": {
-          "Volatile market regime: abstain": 7,
-          "Specialists disagree or have insufficient conviction": 391
+          "Specialists disagree or have insufficient conviction": 346,
+          "Volatile market regime: abstain": 30,
+          "Risk or estimated execution cost gate blocked": 22
         }
       },
       {
-        "start": "2026-05-23",
-        "end": "2026-08-10",
+        "start": "2026-04-04",
+        "end": "2026-06-22",
         "observations": 400,
-        "signals": 3,
-        "coverage": 0.0075,
-        "correctDirections": 2,
-        "directionalHitRate": 0.66667,
-        "sumGrossUnitNotionalReturns": -0.000334,
-        "sumNetUnitNotionalReturns": -0.012334,
+        "signals": 4,
+        "coverage": 0.01,
+        "correctDirections": 3,
+        "directionalHitRate": 0.75,
+        "sumGrossUnitNotionalReturns": 0.080797,
+        "sumNetUnitNotionalReturns": 0.064797,
         "assumedRoundTripCost": 0.004,
         "noTradeReasons": {
-          "Specialists disagree or have insufficient conviction": 374,
-          "Risk or estimated execution cost gate blocked": 7,
-          "Volatile market regime: abstain": 16
+          "Specialists disagree or have insufficient conviction": 372,
+          "Volatile market regime: abstain": 17,
+          "Risk or estimated execution cost gate blocked": 7
         }
       },
       {
-        "start": "2026-08-11",
-        "end": "2026-10-30",
-        "observations": 405,
+        "start": "2026-06-23",
+        "end": "2026-09-10",
+        "observations": 400,
+        "signals": 1,
+        "coverage": 0.0025,
+        "correctDirections": 1,
+        "directionalHitRate": 1.0,
+        "sumGrossUnitNotionalReturns": 0.014018,
+        "sumNetUnitNotionalReturns": 0.010018,
+        "assumedRoundTripCost": 0.004,
+        "noTradeReasons": {
+          "Specialists disagree or have insufficient conviction": 366,
+          "Volatile market regime: abstain": 15,
+          "Risk or estimated execution cost gate blocked": 18
+        }
+      },
+      {
+        "start": "2026-09-11",
+        "end": "2026-11-29",
+        "observations": 400,
         "signals": 2,
-        "coverage": 0.00494,
+        "coverage": 0.005,
         "correctDirections": 2,
         "directionalHitRate": 1.0,
-        "sumGrossUnitNotionalReturns": 0.036537,
-        "sumNetUnitNotionalReturns": 0.028537,
+        "sumGrossUnitNotionalReturns": 0.043133,
+        "sumNetUnitNotionalReturns": 0.035133,
         "assumedRoundTripCost": 0.004,
         "noTradeReasons": {
-          "Specialists disagree or have insufficient conviction": 359,
-          "Volatile market regime: abstain": 24,
-          "Risk or estimated execution cost gate blocked": 20
+          "Specialists disagree or have insufficient conviction": 366,
+          "Risk or estimated execution cost gate blocked": 5,
+          "Volatile market regime: abstain": 27
         }
       }
     ],
-    "observations": 1605,
-    "signals": 10,
-    "coverage": 0.00623,
-    "sumNetUnitNotionalReturns": 0.014741,
+    "observations": 1600,
+    "signals": 9,
+    "coverage": 0.00562,
+    "sumNetUnitNotionalReturns": 0.04844,
     "warning": "Exploratory and in-sample for the hand-chosen council rules, even though dates match walk-forward model test windows. Signals share days and correlated assets; summed unit-notional returns are NOT portfolio P&L. Close-to-close prices omit execution uncertainty, funding and borrow costs. No demonstrated profitability."
   },
   "selectiveForecasting": {
     "status": "evaluated",
-    "total": 1605,
-    "selected": 314,
-    "coverage": 0.1956,
-    "selectedBrier": 0.253137,
+    "total": 1600,
+    "selected": 324,
+    "coverage": 0.2025,
+    "selectedBrier": 0.256204,
     "rule": "Illustrative fixed filter: forecast only if absolute previous-day log return >=3%; fixed momentum probability 55/45.",
     "warning": "Abstention is not evidence of superior predictions; scores on selected examples cannot be directly compared with full-coverage scores."
   },
