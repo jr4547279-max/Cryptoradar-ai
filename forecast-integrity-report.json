@@ -1,8 +1,8 @@
 {
   "status": "FAIL",
   "forecasts": 5000,
-  "matured": 4884,
-  "pending": 116,
+  "matured": 4885,
+  "pending": 115,
   "issues": [
     {
       "index": 0,
@@ -17,7 +17,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 5,
+      "index": 7,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -25,11 +25,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 10,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 11,
+      "index": 9,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -41,6 +37,10 @@
       "reason": "missing_challenger_trialId"
     },
     {
+      "index": 16,
+      "reason": "missing_challenger_trialId"
+    },
+    {
       "index": 17,
       "reason": "missing_challenger_trialId"
     },
@@ -49,7 +49,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 20,
+      "index": 21,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -61,59 +61,55 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 29,
+      "index": 26,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 39,
+      "index": 28,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 45,
+      "index": 32,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 51,
+      "index": 44,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 56,
+      "index": 52,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 63,
+      "index": 54,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 70,
+      "index": 59,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 71,
+      "index": 67,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 72,
+      "index": 73,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 78,
+      "index": 75,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 87,
+      "index": 76,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 91,
+      "index": 81,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 94,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 95,
+      "index": 90,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -121,11 +117,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
+      "index": 98,
+      "reason": "missing_challenger_trialId"
+    },
+    {
       "index": 100,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 101,
+      "index": 103,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -133,11 +133,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 105,
+      "index": 107,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 106,
+      "index": 108,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -145,11 +145,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 111,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 113,
+      "index": 112,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -161,11 +157,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 118,
+      "index": 116,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 119,
+      "index": 117,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -173,43 +169,43 @@
       "reason": "missing_challenger_trialId"
     },
     {
+      "index": 122,
+      "reason": "missing_challenger_trialId"
+    },
+    {
       "index": 123,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 125,
+      "index": 126,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 129,
+      "index": 128,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 141,
+      "index": 134,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 149,
+      "index": 143,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 151,
+      "index": 153,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 156,
+      "index": 154,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 164,
+      "index": 160,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 170,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 172,
+      "index": 167,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -217,27 +213,27 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 178,
+      "index": 176,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 187,
+      "index": 177,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 194,
+      "index": 181,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 195,
+      "index": 193,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 197,
+      "index": 198,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 200,
+      "index": 199,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -253,7 +249,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 206,
+      "index": 208,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -261,11 +257,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 211,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 212,
+      "index": 210,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -273,7 +265,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 214,
+      "index": 215,
+      "reason": "missing_challenger_trialId"
+    },
+    {
+      "index": 216,
+      "reason": "missing_challenger_trialId"
+    },
+    {
+      "index": 217,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -281,11 +281,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 219,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 220,
+      "index": 222,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -293,39 +289,39 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 225,
+      "index": 224,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 231,
+      "index": 227,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 240,
+      "index": 229,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 250,
+      "index": 233,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 251,
+      "index": 245,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 257,
+      "index": 253,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 264,
+      "index": 255,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 270,
+      "index": 261,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 273,
+      "index": 268,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -333,27 +329,27 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 278,
+      "index": 276,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 290,
+      "index": 277,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 295,
+      "index": 281,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 296,
+      "index": 293,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 298,
+      "index": 299,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 301,
+      "index": 300,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -369,7 +365,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 307,
+      "index": 309,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -377,11 +373,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 312,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 313,
+      "index": 311,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -389,7 +381,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 315,
+      "index": 316,
+      "reason": "missing_challenger_trialId"
+    },
+    {
+      "index": 317,
+      "reason": "missing_challenger_trialId"
+    },
+    {
+      "index": 318,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -397,15 +397,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 320,
+      "index": 321,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 321,
+      "index": 324,
       "reason": "missing_challenger_trialId"
     }
   ],
-  "issueCount": 3060,
+  "issueCount": 3128,
   "limitation": "Checks internal consistency, not independent immutability or market data authenticity.",
-  "checkedAt": "2026-12-20T06:25:15.592797+00:00"
+  "checkedAt": "2026-12-20T12:40:30.556990+00:00"
 }
