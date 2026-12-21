@@ -5,11 +5,15 @@
   "pending": 115,
   "issues": [
     {
+      "index": 0,
+      "reason": "missing_challenger_trialId"
+    },
+    {
       "index": 1,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 2,
+      "index": 4,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -21,15 +25,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 7,
+      "index": 9,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 10,
+      "index": 11,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 12,
+      "index": 13,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -41,7 +45,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 16,
+      "index": 18,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -49,47 +53,47 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 20,
+      "index": 21,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 22,
+      "index": 23,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 24,
+      "index": 25,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 26,
+      "index": 29,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 30,
+      "index": 41,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 42,
+      "index": 49,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 50,
+      "index": 51,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 52,
+      "index": 56,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 57,
+      "index": 64,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 65,
+      "index": 70,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 71,
+      "index": 72,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -97,15 +101,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 74,
+      "index": 78,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 79,
+      "index": 87,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 88,
+      "index": 94,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -113,11 +117,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 96,
+      "index": 97,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 98,
+      "index": 100,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -125,7 +129,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 102,
+      "index": 104,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -137,11 +141,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 107,
+      "index": 109,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 110,
+      "index": 111,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -157,7 +161,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 115,
+      "index": 118,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -169,23 +173,23 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 121,
+      "index": 123,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 124,
+      "index": 125,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 126,
+      "index": 131,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 132,
+      "index": 140,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 141,
+      "index": 150,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -193,19 +197,19 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 152,
+      "index": 157,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 158,
+      "index": 164,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 165,
+      "index": 170,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 171,
+      "index": 173,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -213,15 +217,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 175,
+      "index": 178,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 179,
+      "index": 190,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 191,
+      "index": 195,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -229,11 +233,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 197,
+      "index": 198,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 199,
+      "index": 201,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -241,7 +245,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 203,
+      "index": 205,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -253,11 +257,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 208,
+      "index": 210,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 211,
+      "index": 212,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -273,7 +277,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 216,
+      "index": 219,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -285,43 +289,43 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 222,
+      "index": 224,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 225,
+      "index": 226,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 227,
+      "index": 230,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 231,
+      "index": 242,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 243,
+      "index": 250,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 251,
+      "index": 252,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 253,
+      "index": 258,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 259,
+      "index": 265,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 266,
+      "index": 271,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 272,
+      "index": 273,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -329,15 +333,15 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 275,
+      "index": 278,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 279,
+      "index": 290,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 291,
+      "index": 296,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -345,11 +349,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 298,
+      "index": 299,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 300,
+      "index": 302,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -357,7 +361,7 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 304,
+      "index": 306,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -369,11 +373,11 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 309,
+      "index": 311,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 312,
+      "index": 313,
       "reason": "missing_challenger_trialId"
     },
     {
@@ -389,23 +393,19 @@
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 317,
+      "index": 318,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 319,
+      "index": 321,
       "reason": "missing_challenger_trialId"
     },
     {
-      "index": 322,
-      "reason": "missing_challenger_trialId"
-    },
-    {
-      "index": 324,
+      "index": 323,
       "reason": "missing_challenger_trialId"
     }
   ],
   "issueCount": 3127,
   "limitation": "Checks internal consistency, not independent immutability or market data authenticity.",
-  "checkedAt": "2026-12-20T21:44:18.694006+00:00"
+  "checkedAt": "2026-12-21T01:23:31.059233+00:00"
 }
