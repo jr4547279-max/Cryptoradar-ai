@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:34:54.020137+00:00",
+  "generatedAt": "2026-12-22T07:33:15.140549+00:00",
   "status": "evaluated",
   "model": "trend-logistic-v1",
   "trainingData": "Real CoinGecko historical market_chart prices and prospective recorded prices only; synthetic scenarios excluded",
@@ -51,16 +51,16 @@
   "trainEndDateUtc": "2026-09-09",
   "holdoutStartDateUtc": "2026-09-11",
   "holdoutEndDateUtc": "2026-12-21",
-  "holdoutBrier": 0.249463,
-  "constantTrainRateBrier": 0.250374,
+  "holdoutBrier": 0.249385,
+  "constantTrainRateBrier": 0.250246,
   "neutral50Brier": 0.25,
   "bestConstantBaselineBrier": 0.25,
   "bestConstantBaselineName": "neutral_0.5",
   "betterThanConstantBaseline": true,
-  "baselineImprovementBrier": 0.000537,
-  "holdoutLogLoss": 0.692093,
-  "holdoutAccuracy": 0.521096,
-  "constantMajorityAccuracy": 0.503549,
+  "baselineImprovementBrier": 0.000615,
+  "holdoutLogLoss": 0.691937,
+  "holdoutAccuracy": 0.523462,
+  "constantMajorityAccuracy": 0.506309,
   "calibrationBins": [
     {
       "lowerBound": 0.2,
@@ -81,14 +81,14 @@
       "upperBound": 0.5,
       "count": 4653,
       "meanPredictedProbability": 0.47678,
-      "observedUpRate": 0.487
+      "observedUpRate": 0.4842
     },
     {
       "lowerBound": 0.5,
       "upperBound": 0.6,
       "count": 372,
       "meanPredictedProbability": 0.51128,
-      "observedUpRate": 0.62097
+      "observedUpRate": 0.61828
     },
     {
       "lowerBound": 0.6,
@@ -276,7 +276,7 @@
     "epochsRun": 501,
     "convergedByGradientTolerance": true
   },
-  "datasetSha256": "40ef20c97901fcdebacf73dd6fcf9cdf8663b85337878b23ee8f00f715250b94",
+  "datasetSha256": "5fad781acb7c1aebce077408bdba81bfe1380dbc66c4b0fd1d97d10a96f63e1c",
   "holdoutStatus": "REUSED_HISTORICAL_EXPLORATORY_BENCHMARK",
   "independentProspectiveValidationRequired": true,
   "holdoutLimitations": [
