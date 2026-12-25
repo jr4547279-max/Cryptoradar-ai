@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-24T22:58:25.250195+00:00",
+  "checkedAt": "2026-12-25T03:12:50.371129+00:00",
   "collection": "success",
   "unitTests": "success",
   "historicalBackfillStep": "success",
   "historicalEvidenceStatus": "CAP_REACHED",
   "historicalAssetsWithHistory": 30,
-  "historicalDailySamples": 9150,
+  "historicalDailySamples": 9120,
   "dataAgentStep": "success",
   "dataAgentAuditStatus": "PASS",
   "historicalEvidenceAuditStatus": "PASS",
@@ -14,9 +14,9 @@
   "trendExperimentsStep": "success",
   "trendChallengerStep": "success",
   "modelTrainingStatus": "evaluated",
-  "modelExamples": 12254,
+  "modelExamples": 12320,
   "modelCoins": 103,
-  "holdoutBrier": 0.249329,
+  "holdoutBrier": 0.249666,
   "bestConstantBaselineBrier": 0.25,
   "beatsConstantBaseline": true,
   "candidateModelStatus": "FITTED_UNPROMOTED_CANDIDATE",
@@ -33,5 +33,5 @@
   "automaticModelPromotion": false,
   "realTradingEnabled": false,
   "rewards": "failure",
-  "runUrl": "https://github.com/jr4547279-max/Cryptoradar-ai/actions/runs/51681567556"
+  "runUrl": "https://github.com/jr4547279-max/Cryptoradar-ai/actions/runs/51714071908"
 }
