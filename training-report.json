@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T22:54:06.420410+00:00",
+  "generatedAt": "2026-12-26T03:00:24.460101+00:00",
   "status": "evaluated",
   "model": "trend-logistic-v1",
   "trainingData": "Real CoinGecko historical market_chart prices and prospective recorded prices only; synthetic scenarios excluded",
   "validation": "Chronological UTC-day split; 70% earlier dates for training; one-day embargo; later dates held out; no random shuffling",
-  "examples": 12320,
+  "examples": 12386,
   "uniqueCoins": 103,
   "distinctExampleUtcDays": 337,
   "trainExamples": 7020,
-  "testExamples": 5270,
+  "testExamples": 5336,
   "testDays": 102,
   "trainingPositiveRate": 0.477066,
   "trainingCoins": [
@@ -43,58 +43,58 @@
     "uniswap",
     "vechain"
   ],
-  "trainStartUtcDay": 20475,
-  "trainEndUtcDay": 20708,
-  "holdoutStartUtcDay": 20710,
-  "holdoutEndUtcDay": 20811,
-  "trainStartDateUtc": "2026-01-22",
-  "trainEndDateUtc": "2026-09-12",
-  "holdoutStartDateUtc": "2026-09-14",
-  "holdoutEndDateUtc": "2026-12-24",
-  "holdoutBrier": 0.24974,
-  "constantTrainRateBrier": 0.250578,
+  "trainStartUtcDay": 20476,
+  "trainEndUtcDay": 20709,
+  "holdoutStartUtcDay": 20711,
+  "holdoutEndUtcDay": 20812,
+  "trainStartDateUtc": "2026-01-23",
+  "trainEndDateUtc": "2026-09-13",
+  "holdoutStartDateUtc": "2026-09-15",
+  "holdoutEndDateUtc": "2026-12-25",
+  "holdoutBrier": 0.249611,
+  "constantTrainRateBrier": 0.25038,
   "neutral50Brier": 0.25,
   "bestConstantBaselineBrier": 0.25,
   "bestConstantBaselineName": "neutral_0.5",
   "betterThanConstantBaseline": true,
-  "baselineImprovementBrier": 0.00026,
-  "holdoutLogLoss": 0.69265,
-  "holdoutAccuracy": 0.517268,
-  "constantMajorityAccuracy": 0.498861,
+  "baselineImprovementBrier": 0.000389,
+  "holdoutLogLoss": 0.692396,
+  "holdoutAccuracy": 0.520052,
+  "constantMajorityAccuracy": 0.503186,
   "calibrationBins": [
     {
       "lowerBound": 0.2,
       "upperBound": 0.3,
       "count": 4,
-      "meanPredictedProbability": 0.27692,
+      "meanPredictedProbability": 0.27181,
       "observedUpRate": 0.5
     },
     {
       "lowerBound": 0.3,
       "upperBound": 0.4,
-      "count": 39,
-      "meanPredictedProbability": 0.37568,
-      "observedUpRate": 0.48718
+      "count": 44,
+      "meanPredictedProbability": 0.37453,
+      "observedUpRate": 0.5
     },
     {
       "lowerBound": 0.4,
       "upperBound": 0.5,
-      "count": 4866,
-      "meanPredictedProbability": 0.4774,
-      "observedUpRate": 0.49137
+      "count": 4856,
+      "meanPredictedProbability": 0.47719,
+      "observedUpRate": 0.48723
     },
     {
       "lowerBound": 0.5,
       "upperBound": 0.6,
-      "count": 360,
-      "meanPredictedProbability": 0.51066,
-      "observedUpRate": 0.63611
+      "count": 431,
+      "meanPredictedProbability": 0.51074,
+      "observedUpRate": 0.60557
     },
     {
       "lowerBound": 0.6,
       "upperBound": 0.7,
       "count": 1,
-      "meanPredictedProbability": 0.62995,
+      "meanPredictedProbability": 0.63372,
       "observedUpRate": 0.0
     }
   ],
@@ -104,7 +104,7 @@
     "selectionMetric": "weighted mean validation Brier score",
     "selectionData": "development dates only; final chronological holdout excluded",
     "selectedL2": 0.5,
-    "selectedMeanValidationBrier": 0.249929,
+    "selectedMeanValidationBrier": 0.250306,
     "selectedBeatsBestConstantBaseline": false,
     "candidateGrid": [
       0.005,
@@ -115,152 +115,152 @@
     "candidates": [
       {
         "l2": 0.005,
-        "meanValidationBrier": 0.250631,
-        "trainRateBaselineBrier": 0.249482,
+        "meanValidationBrier": 0.251192,
+        "trainRateBaselineBrier": 0.249864,
         "neutral50BaselineBrier": 0.25,
-        "bestConstantBaselineBrier": 0.249482,
+        "bestConstantBaselineBrier": 0.249864,
         "beatsBestConstantBaseline": false,
         "validationExamples": 2520,
         "folds": [
           {
             "fold": 1,
             "validationExamples": 840,
-            "validationStartUtcDay": 20592,
-            "validationEndUtcDay": 20619,
-            "candidateBrier": 0.251915,
-            "trainRateBaselineBrier": 0.248214,
+            "validationStartUtcDay": 20593,
+            "validationEndUtcDay": 20620,
+            "candidateBrier": 0.253955,
+            "trainRateBaselineBrier": 0.249095,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 2,
             "validationExamples": 840,
-            "validationStartUtcDay": 20627,
-            "validationEndUtcDay": 20654,
-            "candidateBrier": 0.244638,
-            "trainRateBaselineBrier": 0.249274,
+            "validationStartUtcDay": 20628,
+            "validationEndUtcDay": 20655,
+            "candidateBrier": 0.245728,
+            "trainRateBaselineBrier": 0.250675,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 3,
             "validationExamples": 840,
-            "validationStartUtcDay": 20662,
-            "validationEndUtcDay": 20689,
-            "candidateBrier": 0.25534,
-            "trainRateBaselineBrier": 0.250959,
+            "validationStartUtcDay": 20663,
+            "validationEndUtcDay": 20690,
+            "candidateBrier": 0.253893,
+            "trainRateBaselineBrier": 0.249823,
             "neutral50BaselineBrier": 0.25
           }
         ]
       },
       {
         "l2": 0.02,
-        "meanValidationBrier": 0.250519,
-        "trainRateBaselineBrier": 0.249482,
+        "meanValidationBrier": 0.25109,
+        "trainRateBaselineBrier": 0.249864,
         "neutral50BaselineBrier": 0.25,
-        "bestConstantBaselineBrier": 0.249482,
+        "bestConstantBaselineBrier": 0.249864,
         "beatsBestConstantBaseline": false,
         "validationExamples": 2520,
         "folds": [
           {
             "fold": 1,
             "validationExamples": 840,
-            "validationStartUtcDay": 20592,
-            "validationEndUtcDay": 20619,
-            "candidateBrier": 0.251282,
-            "trainRateBaselineBrier": 0.248214,
+            "validationStartUtcDay": 20593,
+            "validationEndUtcDay": 20620,
+            "candidateBrier": 0.253275,
+            "trainRateBaselineBrier": 0.249095,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 2,
             "validationExamples": 840,
-            "validationStartUtcDay": 20627,
-            "validationEndUtcDay": 20654,
-            "candidateBrier": 0.245584,
-            "trainRateBaselineBrier": 0.249274,
+            "validationStartUtcDay": 20628,
+            "validationEndUtcDay": 20655,
+            "candidateBrier": 0.246717,
+            "trainRateBaselineBrier": 0.250675,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 3,
             "validationExamples": 840,
-            "validationStartUtcDay": 20662,
-            "validationEndUtcDay": 20689,
-            "candidateBrier": 0.254689,
-            "trainRateBaselineBrier": 0.250959,
+            "validationStartUtcDay": 20663,
+            "validationEndUtcDay": 20690,
+            "candidateBrier": 0.253278,
+            "trainRateBaselineBrier": 0.249823,
             "neutral50BaselineBrier": 0.25
           }
         ]
       },
       {
         "l2": 0.1,
-        "meanValidationBrier": 0.250325,
-        "trainRateBaselineBrier": 0.249482,
+        "meanValidationBrier": 0.250848,
+        "trainRateBaselineBrier": 0.249864,
         "neutral50BaselineBrier": 0.25,
-        "bestConstantBaselineBrier": 0.249482,
+        "bestConstantBaselineBrier": 0.249864,
         "beatsBestConstantBaseline": false,
         "validationExamples": 2520,
         "folds": [
           {
             "fold": 1,
             "validationExamples": 840,
-            "validationStartUtcDay": 20592,
-            "validationEndUtcDay": 20619,
-            "candidateBrier": 0.250147,
-            "trainRateBaselineBrier": 0.248214,
+            "validationStartUtcDay": 20593,
+            "validationEndUtcDay": 20620,
+            "candidateBrier": 0.251897,
+            "trainRateBaselineBrier": 0.249095,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 2,
             "validationExamples": 840,
-            "validationStartUtcDay": 20627,
-            "validationEndUtcDay": 20654,
-            "candidateBrier": 0.247443,
-            "trainRateBaselineBrier": 0.249274,
+            "validationStartUtcDay": 20628,
+            "validationEndUtcDay": 20655,
+            "candidateBrier": 0.24865,
+            "trainRateBaselineBrier": 0.250675,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 3,
             "validationExamples": 840,
-            "validationStartUtcDay": 20662,
-            "validationEndUtcDay": 20689,
-            "candidateBrier": 0.253384,
-            "trainRateBaselineBrier": 0.250959,
+            "validationStartUtcDay": 20663,
+            "validationEndUtcDay": 20690,
+            "candidateBrier": 0.251997,
+            "trainRateBaselineBrier": 0.249823,
             "neutral50BaselineBrier": 0.25
           }
         ]
       },
       {
         "l2": 0.5,
-        "meanValidationBrier": 0.249929,
-        "trainRateBaselineBrier": 0.249482,
+        "meanValidationBrier": 0.250306,
+        "trainRateBaselineBrier": 0.249864,
         "neutral50BaselineBrier": 0.25,
-        "bestConstantBaselineBrier": 0.249482,
+        "bestConstantBaselineBrier": 0.249864,
         "beatsBestConstantBaseline": false,
         "validationExamples": 2520,
         "folds": [
           {
             "fold": 1,
             "validationExamples": 840,
-            "validationStartUtcDay": 20592,
-            "validationEndUtcDay": 20619,
-            "candidateBrier": 0.249002,
-            "trainRateBaselineBrier": 0.248214,
+            "validationStartUtcDay": 20593,
+            "validationEndUtcDay": 20620,
+            "candidateBrier": 0.250292,
+            "trainRateBaselineBrier": 0.249095,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 2,
             "validationExamples": 840,
-            "validationStartUtcDay": 20627,
-            "validationEndUtcDay": 20654,
-            "candidateBrier": 0.248538,
-            "trainRateBaselineBrier": 0.249274,
+            "validationStartUtcDay": 20628,
+            "validationEndUtcDay": 20655,
+            "candidateBrier": 0.249826,
+            "trainRateBaselineBrier": 0.250675,
             "neutral50BaselineBrier": 0.25
           },
           {
             "fold": 3,
             "validationExamples": 840,
-            "validationStartUtcDay": 20662,
-            "validationEndUtcDay": 20689,
-            "candidateBrier": 0.252248,
-            "trainRateBaselineBrier": 0.250959,
+            "validationStartUtcDay": 20663,
+            "validationEndUtcDay": 20690,
+            "candidateBrier": 0.2508,
+            "trainRateBaselineBrier": 0.249823,
             "neutral50BaselineBrier": 0.25
           }
         ]
@@ -276,7 +276,7 @@
     "epochsRun": 500,
     "convergedByGradientTolerance": true
   },
-  "datasetSha256": "dce1c196bfd0189c7f70aa571e34092a8d11687fa0af415280686a5f5b2d2236",
+  "datasetSha256": "41a8ab03b16d0f3246e6f02992ce06549445a25884405eda4533cfc7580671f3",
   "holdoutStatus": "REUSED_HISTORICAL_EXPLORATORY_BENCHMARK",
   "independentProspectiveValidationRequired": true,
   "holdoutLimitations": [
