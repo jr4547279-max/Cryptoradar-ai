@@ -1,12 +1,12 @@
 {
   "status": "PASS",
-  "checkedAt": "2026-12-28T17:47:11.913000+00:00",
+  "checkedAt": "2026-12-29T01:52:49.295000+00:00",
   "sourceDeclaredByCollector": "CoinGecko public markets endpoint; source authenticity is not independently verified",
-  "observations": 6956,
-  "validObservations": 6956,
+  "observations": 7056,
+  "validObservations": 7056,
   "coins": 120,
-  "utcDays": 69,
-  "latestObservationMs": 1798480014588,
+  "utcDays": 70,
+  "latestObservationMs": 1798509146408,
   "forecasts": 5000,
   "maturedForecasts": 4888,
   "pendingForecasts": 112,
@@ -16,10 +16,10 @@
   "warnings": [],
   "historicalDataQuality": {
     "status": "PASS",
-    "observations": 9030,
-    "validObservations": 9030,
+    "observations": 9000,
+    "validObservations": 9000,
     "coins": 30,
-    "utcDays": 301,
+    "utcDays": 300,
     "warnings": [
       "latest_observation_older_than_36_hours"
     ],

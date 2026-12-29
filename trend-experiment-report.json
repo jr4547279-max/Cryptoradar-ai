@@ -12,8 +12,8 @@
         8
       ],
       "l2": 2.0,
-      "developmentBrier": 0.250291,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250073,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -30,8 +30,8 @@
         7
       ],
       "l2": 2.0,
-      "developmentBrier": 0.250466,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250251,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -48,8 +48,8 @@
         11
       ],
       "l2": 2.0,
-      "developmentBrier": 0.250487,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250258,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -73,8 +73,8 @@
         11
       ],
       "l2": 2.0,
-      "developmentBrier": 0.250492,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250264,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -92,26 +92,8 @@
         8
       ],
       "l2": 0.5,
-      "developmentBrier": 0.250524,
-      "trainingRateBaselineBrier": 0.250349,
-      "neutralBaselineBrier": 0.25,
-      "bestConstantBaselineBrier": 0.25,
-      "beatsConstantBaselineOnDevelopment": false,
-      "validationExamples": 2520,
-      "folds": 3
-    },
-    {
-      "featureGroup": "short_momentum",
-      "featureIndices": [
-        0,
-        1,
-        2,
-        5,
-        7
-      ],
-      "l2": 0.5,
-      "developmentBrier": 0.250824,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250287,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -128,8 +110,26 @@
         11
       ],
       "l2": 0.5,
-      "developmentBrier": 0.25086,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250589,
+      "trainingRateBaselineBrier": 0.250157,
+      "neutralBaselineBrier": 0.25,
+      "bestConstantBaselineBrier": 0.25,
+      "beatsConstantBaselineOnDevelopment": false,
+      "validationExamples": 2520,
+      "folds": 3
+    },
+    {
+      "featureGroup": "short_momentum",
+      "featureIndices": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "l2": 0.5,
+      "developmentBrier": 0.250625,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -153,8 +153,8 @@
         11
       ],
       "l2": 0.5,
-      "developmentBrier": 0.250968,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250746,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -172,8 +172,26 @@
         8
       ],
       "l2": 0.1,
-      "developmentBrier": 0.251089,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.250906,
+      "trainingRateBaselineBrier": 0.250157,
+      "neutralBaselineBrier": 0.25,
+      "bestConstantBaselineBrier": 0.25,
+      "beatsConstantBaselineOnDevelopment": false,
+      "validationExamples": 2520,
+      "folds": 3
+    },
+    {
+      "featureGroup": "trend_distance",
+      "featureIndices": [
+        0,
+        2,
+        9,
+        10,
+        11
+      ],
+      "l2": 0.1,
+      "developmentBrier": 0.251158,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -191,8 +209,8 @@
         8
       ],
       "l2": 0.02,
-      "developmentBrier": 0.251428,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.251327,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -209,26 +227,8 @@
         7
       ],
       "l2": 0.1,
-      "developmentBrier": 0.251443,
-      "trainingRateBaselineBrier": 0.250349,
-      "neutralBaselineBrier": 0.25,
-      "bestConstantBaselineBrier": 0.25,
-      "beatsConstantBaselineOnDevelopment": false,
-      "validationExamples": 2520,
-      "folds": 3
-    },
-    {
-      "featureGroup": "trend_distance",
-      "featureIndices": [
-        0,
-        2,
-        9,
-        10,
-        11
-      ],
-      "l2": 0.1,
-      "developmentBrier": 0.251471,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.251344,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -252,8 +252,8 @@
         11
       ],
       "l2": 0.1,
-      "developmentBrier": 0.251558,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.251393,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -261,17 +261,17 @@
       "folds": 3
     },
     {
-      "featureGroup": "short_momentum",
+      "featureGroup": "trend_distance",
       "featureIndices": [
         0,
-        1,
         2,
-        5,
-        7
+        9,
+        10,
+        11
       ],
       "l2": 0.02,
-      "developmentBrier": 0.251815,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.251561,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -295,8 +295,8 @@
         11
       ],
       "l2": 0.02,
-      "developmentBrier": 0.251817,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.25166,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -304,17 +304,17 @@
       "folds": 3
     },
     {
-      "featureGroup": "trend_distance",
+      "featureGroup": "short_momentum",
       "featureIndices": [
         0,
+        1,
         2,
-        9,
-        10,
-        11
+        5,
+        7
       ],
       "l2": 0.02,
-      "developmentBrier": 0.251908,
-      "trainingRateBaselineBrier": 0.250349,
+      "developmentBrier": 0.251799,
+      "trainingRateBaselineBrier": 0.250157,
       "neutralBaselineBrier": 0.25,
       "bestConstantBaselineBrier": 0.25,
       "beatsConstantBaselineOnDevelopment": false,
@@ -333,8 +333,8 @@
       8
     ],
     "l2": 2.0,
-    "developmentBrier": 0.250291,
-    "trainingRateBaselineBrier": 0.250349,
+    "developmentBrier": 0.250073,
+    "trainingRateBaselineBrier": 0.250157,
     "neutralBaselineBrier": 0.25,
     "bestConstantBaselineBrier": 0.25,
     "beatsConstantBaselineOnDevelopment": false,
@@ -348,7 +348,7 @@
     "Selecting among many candidates increases overfitting risk; prospective shadow testing is required.",
     "No model is promoted or connected to real-money trading."
   ],
-  "generatedAt": "2026-12-28T17:51:42.578130+00:00",
+  "generatedAt": "2026-12-29T01:58:32.033447+00:00",
   "developmentExamples": 7020,
   "outerHoldoutUsedForSelection": false,
   "realTradingEnabled": false
