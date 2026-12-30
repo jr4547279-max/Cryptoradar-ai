@@ -407,5 +407,5 @@
   ],
   "issueCount": 3729,
   "limitation": "Checks internal consistency, not independent immutability or market data authenticity.",
-  "checkedAt": "2026-12-30T15:13:35.277783+00:00"
+  "checkedAt": "2026-12-30T22:58:15.154821+00:00"
 }
